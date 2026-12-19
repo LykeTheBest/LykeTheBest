@@ -72,26 +72,6 @@ const developer = {
 
 <br/>
 
-## Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=LykeTheBest&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=12&margin-h=12" alt="trophies" />
-
-</div>
-
-<br/>
-
-## Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=LykeTheBest&bg_color=0d1117&color=8b949e&line=1f6feb&point=58a6ff&area=true&area_color=1f6feb&hide_border=true" alt="activity graph" width="100%" />
-
-</div>
-
-<br/>
-
 <div align="center">
 
 <a href="https://github.com/LykeTheBest"><img src="https://img.shields.io/badge/GitHub-LykeTheBest-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
